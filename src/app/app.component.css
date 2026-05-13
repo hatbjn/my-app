@@ -1,0 +1,19 @@
+.container {
+    width: 300px;
+    margin: 50px auto;
+    font-family: Arial;
+  }
+  
+  input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    background: #1976d2;
+    color: white;
+    border: none;
+  }

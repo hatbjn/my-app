@@ -1,0 +1,11 @@
+<h2>Simple CRUD Project</h2>
+
+<button (click)="create()">Create Item</button>
+
+<ul>
+  <li *ngFor="let item of items">
+    {{ item.name }}
+    <button (click)="update(item)">Update</button>
+    <button (click)="delete(item.id)">Delete</button>
+  </li>
+</ul>
